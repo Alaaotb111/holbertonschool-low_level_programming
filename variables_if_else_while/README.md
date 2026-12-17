@@ -4,3 +4,4 @@ C if/else and loops.
 1-last_digit.c: Prints the last digit of a random number and compares it.
 2-print_alphabet.c: Prints the alphabet in lowercase.
 3-print_alphabets.c: Prints the alphabet in lowercase, then uppercase.
+4-print_alphabt.c: Prints the lowercase alphabet except q and e.
