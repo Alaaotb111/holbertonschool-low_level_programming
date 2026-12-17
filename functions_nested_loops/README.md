@@ -7,3 +7,4 @@ C functions, loops.
 4-isalpha.c: Checks for alphabetic character.
 5-sign.c: Prints the sign of a number.
 6-abs.c: Computes the absolute value of an integer.
+7-print_last_digit.c: Prints the last digit of a number.
