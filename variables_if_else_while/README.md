@@ -8,3 +8,4 @@ C if/else and loops.
 5-print_numbers.c: Prints all single digit numbers of base 10.
 6-print_numberz.c: Prints all single digit numbers without char variables.
 7-print_tebahpla.c: Prints the lowercase alphabet in reverse.
+8-print_base16.c: Prints all the numbers of base 16 in lowercase.
