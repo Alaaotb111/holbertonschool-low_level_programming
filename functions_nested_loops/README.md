@@ -6,3 +6,4 @@ C functions, loops.
 3-islower.c: Checks for lowercase character.
 4-isalpha.c: Checks for alphabetic character.
 5-sign.c: Prints the sign of a number.
+6-abs.c: Computes the absolute value of an integer.
