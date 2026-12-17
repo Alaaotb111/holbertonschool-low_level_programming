@@ -27,8 +27,8 @@ because it counts the even values of every prefix again, while the
 single-pass result was 25000. The naive algorithm took 2.796754 seconds on
 average, while the single-pass algorithm took 0.000110 seconds. The naive
 implementation was therefore about 25425 times slower.
-In the instrumented program, TOTAL was 0.000796 seconds, with BUILD_DATA at
-0.000295 seconds, PROCESS at 0.000355 seconds and REDUCE at 0.000146 seconds. TOTAL is
+In the instrumented program, TOTAL was 0.000829 seconds, with BUILD_DATA at
+0.000328 seconds, PROCESS at 0.000354 seconds and REDUCE at 0.000147 seconds. TOTAL is
 greater than or equal to every phase, and the three phases are all very
 short because each one is a single pass over 50000 values.
 ## Relation Between Runtime and Energy Consumption
