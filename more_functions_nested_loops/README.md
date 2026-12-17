@@ -7,3 +7,4 @@
 5-more_numbers.c: Prints 10 times the numbers from 0 to 14.
 6-print_line.c: Draws a straight line.
 7-print_diagonal.c: Draws a diagonal line.
+8-print_square.c: Prints a square.
