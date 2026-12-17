@@ -8,3 +8,4 @@ and sizeof.
 3-name: Compiles a C file and creates an executable named cisfun.
 4-puts.c: Prints a sentence using puts.
 5-printf.c: Prints a sentence using printf.
+6-size.c: Prints the size of various types on the computer.
