@@ -6,3 +6,4 @@ C if/else and loops.
 3-print_alphabets.c: Prints the alphabet in lowercase, then uppercase.
 4-print_alphabt.c: Prints the lowercase alphabet except q and e.
 5-print_numbers.c: Prints all single digit numbers of base 10.
+6-print_numberz.c: Prints all single digit numbers without char variables.
