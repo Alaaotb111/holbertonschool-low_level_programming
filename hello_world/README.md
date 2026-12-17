@@ -4,3 +4,4 @@ and sizeof.
 0-preprocessor: Runs a C file through the preprocessor, output saved in c.
 1-compiler: Compiles a C file without linking (produces a .o file).
 2-assembler: Generates the assembly code of a C file (.s file).
+3-name: Compiles a C file and creates an executable named cisfun.
